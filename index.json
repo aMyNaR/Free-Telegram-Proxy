@@ -1,37 +1,32 @@
 {
  "countries": {
-  "AT": {
+  "AE": {
    "count": 1,
-   "flag": "🇦🇹",
-   "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/AT.txt"
+   "flag": "🇦🇪",
+   "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/AE.txt"
   },
-  "BG": {
+  "AU": {
    "count": 1,
-   "flag": "🇧🇬",
-   "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/BG.txt"
+   "flag": "🇦🇺",
+   "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/AU.txt"
   },
-  "BR": {
+  "BD": {
    "count": 1,
-   "flag": "🇧🇷",
-   "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/BR.txt"
+   "flag": "🇧🇩",
+   "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/BD.txt"
   },
   "CA": {
-   "count": 1,
+   "count": 4,
    "flag": "🇨🇦",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/CA.txt"
   },
-  "CH": {
-   "count": 1,
-   "flag": "🇨🇭",
-   "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/CH.txt"
-  },
-  "CZ": {
-   "count": 1,
-   "flag": "🇨🇿",
-   "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/CZ.txt"
+  "CY": {
+   "count": 3,
+   "flag": "🇨🇾",
+   "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/CY.txt"
   },
   "DE": {
-   "count": 229,
+   "count": 124,
    "flag": "🇩🇪",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/DE.txt"
   },
@@ -41,17 +36,17 @@
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/EE.txt"
   },
   "ES": {
-   "count": 1,
+   "count": 2,
    "flag": "🇪🇸",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/ES.txt"
   },
   "FI": {
-   "count": 99,
+   "count": 49,
    "flag": "🇫🇮",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/FI.txt"
   },
   "FR": {
-   "count": 9,
+   "count": 12,
    "flag": "🇫🇷",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/FR.txt"
   },
@@ -66,9 +61,14 @@
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/GR.txt"
   },
   "HK": {
-   "count": 18,
+   "count": 19,
    "flag": "🇭🇰",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/HK.txt"
+  },
+  "IE": {
+   "count": 1,
+   "flag": "🇮🇪",
+   "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/IE.txt"
   },
   "IN": {
    "count": 2,
@@ -76,22 +76,27 @@
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/IN.txt"
   },
   "IR": {
-   "count": 109,
+   "count": 218,
    "flag": "🇮🇷",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/IR.txt"
   },
-  "JP": {
+  "IT": {
    "count": 2,
+   "flag": "🇮🇹",
+   "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/IT.txt"
+  },
+  "JP": {
+   "count": 1,
    "flag": "🇯🇵",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/JP.txt"
   },
   "KR": {
-   "count": 2,
+   "count": 4,
    "flag": "🇰🇷",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/KR.txt"
   },
   "LT": {
-   "count": 2,
+   "count": 3,
    "flag": "🇱🇹",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/LT.txt"
   },
@@ -100,53 +105,58 @@
    "flag": "🇱🇺",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/LU.txt"
   },
-  "LV": {
-   "count": 2,
-   "flag": "🇱🇻",
-   "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/LV.txt"
+  "MD": {
+   "count": 10,
+   "flag": "🇲🇩",
+   "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/MD.txt"
   },
   "NL": {
-   "count": 60,
+   "count": 72,
    "flag": "🇳🇱",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/NL.txt"
   },
   "PL": {
-   "count": 15,
+   "count": 5,
    "flag": "🇵🇱",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/PL.txt"
   },
-  "RO": {
+  "PT": {
    "count": 1,
+   "flag": "🇵🇹",
+   "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/PT.txt"
+  },
+  "RO": {
+   "count": 7,
    "flag": "🇷🇴",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/RO.txt"
   },
   "RU": {
-   "count": 7,
+   "count": 16,
    "flag": "🇷🇺",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/RU.txt"
   },
   "SE": {
-   "count": 5,
+   "count": 8,
    "flag": "🇸🇪",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/SE.txt"
   },
   "SG": {
-   "count": 4,
+   "count": 7,
    "flag": "🇸🇬",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/SG.txt"
   },
   "TR": {
-   "count": 5,
+   "count": 4,
    "flag": "🇹🇷",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/TR.txt"
   },
   "UA": {
-   "count": 2,
+   "count": 1,
    "flag": "🇺🇦",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/UA.txt"
   },
   "US": {
-   "count": 18,
+   "count": 49,
    "flag": "🇺🇸",
    "url": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/countries/US.txt"
   }
@@ -161,102 +171,102 @@
   "verified": "relayed a real MTProto request to Telegram DC and got our nonce back, in all 3 rounds"
  },
  "funnel": {
-  "dc_ok_any_round": 2613,
-  "dns_ok": 4684,
-  "links_collected": 5157,
-  "tcp_ok": 3079,
+  "dc_ok_any_round": 2632,
+  "dns_ok": 5251,
+  "links_collected": 5837,
+  "tcp_ok": 3300,
   "top_ip_share": {
-   "links": 993,
-   "share": 0.3809
+   "links": 263,
+   "share": 0.1025
   },
   "top_network_share": {
-   "links": 1287,
-   "network": "AS215133",
-   "share": 0.4937
+   "links": 777,
+   "network": "135.126.94.0/24",
+   "share": 0.3027
   },
-  "unique_servers_probed": 3081,
-  "unique_targets_probed": 3746,
-  "verified_ips": 610,
-  "verified_links": 2607,
-  "verified_servers": 673
+  "unique_servers_probed": 3769,
+  "unique_targets_probed": 6384,
+  "verified_ips": 639,
+  "verified_links": 2567,
+  "verified_servers": 705
  },
  "mirror_prefix": "https://cdn.jsdelivr.net/gh/aMyNaR/Free-Telegram-Proxy@main",
  "rounds": 3,
  "runner": {
-  "colo": "SEA",
+  "colo": "IAD",
   "loc": "US"
  },
  "schema": 1,
  "tiers": {
   "all": {
-   "count": 5157,
+   "count": 5837,
    "files": {
     "tg.txt": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/all/tg.txt"
    },
-   "servers": 2567
+   "servers": 3146
   },
   "classic": {
-   "count": 289,
+   "count": 266,
    "files": {
     "proxies.json": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/classic/proxies.json",
     "tg.txt": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/classic/tg.txt",
     "tme.txt": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/classic/tme.txt"
    },
-   "servers": 289
+   "servers": 266
   },
   "faketls": {
-   "count": 188,
+   "count": 227,
    "files": {
     "proxies.json": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/faketls/proxies.json",
     "tg.txt": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/faketls/tg.txt",
     "tme.txt": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/faketls/tme.txt"
    },
-   "servers": 188
+   "servers": 227
   },
   "fast": {
-   "count": 156,
+   "count": 170,
    "files": {
     "proxies.json": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/fast/proxies.json",
     "tg.txt": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/fast/tg.txt",
     "tme.txt": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/fast/tme.txt"
    },
-   "servers": 156
+   "servers": 170
   },
   "resilient": {
-   "count": 610,
+   "count": 639,
    "files": {
     "proxies.json": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/resilient/proxies.json",
     "tg.txt": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/resilient/tg.txt",
     "tme.txt": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/resilient/tme.txt"
    },
-   "servers": 610
+   "servers": 639
   },
   "secure": {
-   "count": 154,
+   "count": 168,
    "files": {
     "proxies.json": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/secure/proxies.json",
     "tg.txt": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/secure/tg.txt",
     "tme.txt": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/secure/tme.txt"
    },
-   "servers": 154
+   "servers": 168
   },
   "stable": {
-   "count": 579,
+   "count": 454,
    "files": {
     "proxies.json": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/stable/proxies.json",
     "tg.txt": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/stable/tg.txt",
     "tme.txt": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/stable/tme.txt"
    },
-   "servers": 579
+   "servers": 454
   },
   "verified": {
-   "count": 2607,
+   "count": 2567,
    "files": {
     "proxies.json": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/verified/proxies.json",
     "tg.txt": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/verified/tg.txt",
     "tme.txt": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/verified/tme.txt"
    },
-   "servers": 673
+   "servers": 705
   }
  },
  "top100": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/top100.txt",
@@ -264,10 +274,10 @@
   "base_network_cap": 5,
   "count": 100,
   "network_cap": 5,
-  "networks": 50,
+  "networks": 54,
   "proven": 100
  },
  "top50": "https://raw.githubusercontent.com/aMyNaR/Free-Telegram-Proxy/main/top50.txt",
- "updated": "2026-11-05T10:47:32Z",
- "updated_unix": 1793875652
+ "updated": "2026-12-12T10:34:18Z",
+ "updated_unix": 1797071658
 }
